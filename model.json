@@ -1,0 +1,14 @@
+{
+  "base_model_for_finetune": "Open-Sora (hpcaitech/Open-Sora)",
+  "finetune_status": "planned_not_trained",
+  "model": "maxing-prediction-video-1.0",
+  "notes": "Estrutura salva pronta para conectar. Nenhum fine-tune real foi executado: este ambiente nao tem GPU, pesos do OpenSora nem dataset de treino. Nao ha garantia de fisica superior a Sora 2, Seedance ou Kling, nem de ausencia de distorcao.",
+  "provider": "ModelParking AI",
+  "status": "structure_saved_not_connected",
+  "type": "video-generation",
+  "github": {
+    "upstream_base_repo": "https://github.com/hpcaitech/Open-Sora",
+    "repo": "https://github.com/creucatfanboys-ctrl/modelparking-ai",
+    "visibility": "public"
+  }
+}

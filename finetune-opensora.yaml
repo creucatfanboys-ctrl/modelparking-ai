@@ -1,0 +1,26 @@
+# Plano/config de fine-tune do OpenSora (NAO executado)
+# Para executar de verdade e necessario: GPU forte (ex.: A100/H100),
+# pesos oficiais do OpenSora, dataset de videos com licenca de uso
+# e permissao do usuario para acessar os arquivos de treino.
+base_model: OpenSora
+output_model: maxing-prediction-video-1.0
+method: lora
+dataset:
+  path: null  # preencher com permissao do usuario
+  caption_field: caption
+training:
+  resolution: [512, 512]
+  frames: 65
+  learning_rate: 1.0e-5
+  epochs: 3
+  batch_size: 1
+  gradient_checkpointing: true
+  mixed_precision: bf16
+goals:
+  - fisica mais consistente
+  - menos distorcao de personagens
+  - preservar identidade dos personagens de referencia
+status: planned_not_trained
+source:
+  github_repo: https://github.com/hpcaitech/Open-Sora
+  clone: git clone https://github.com/hpcaitech/Open-Sora

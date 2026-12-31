@@ -1,0 +1,22 @@
+# Segredos — nunca commitar
+.env
+*.key
+*api_key*
+*secret*
+
+# Pesos e checkpoints do modelo (grandes demais para o GitHub)
+ckpts/
+checkpoints/
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+
+# Dataset de treino
+dataset/
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
