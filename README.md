@@ -21,3 +21,8 @@ Defina no ambiente/cofre seguro (nunca commite a chave):
 python3 client.py
 # Modelo salvo: maxing-prediction-video-1.0 (estrutura pronta, aguardando conexao)
 ```
+
+## Fine-tune na GPU
+Veja [`train/README.md`](train/README.md): script `train/finetune_gpu.sh`
+pronto para rodar numa máquina com GPU NVIDIA, seguindo o guia oficial do
+Open-Sora, e `train/prepare_dataset.py` para gerar o CSV do dataset.
