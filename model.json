@@ -10,5 +10,13 @@
     "upstream_base_repo": "https://github.com/hpcaitech/Open-Sora",
     "repo": "https://github.com/creucatfanboys-ctrl/modelparking-ai",
     "visibility": "public"
+  },
+  "lite_variant": {
+    "model": "maxing-prediction-video-1.0-lite",
+    "base": "Wan-AI/Wan2.1-T2V-1.3B-Diffusers",
+    "method": "LoRA rank 16, FP16",
+    "target_hardware": "free T4 16GB (Kaggle/Colab)",
+    "status": "planned_not_trained",
+    "plan": "train/PLANO_GPU_GRATIS.md"
   }
 }
